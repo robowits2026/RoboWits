@@ -1,0 +1,9 @@
+type: "flat"
+size: [1.0, 1.0, 0.1]
+position: [0.0, 0.0, 0.0]
+gravity: [0.0, 0.0, -9.81]
+dt: 0.02
+show_viewer: false
+show_fps: false
+ground_friction: 1.0
+ground_restitution: 0.0
